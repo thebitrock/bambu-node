@@ -254,6 +254,7 @@ export class BambuClient extends events.EventEmitter<keyof BambuClientEvents> {
 		if (
 			this._printerData.model === PrinterModel.P1P ||
 			this._printerData.model === PrinterModel.P1S ||
+			this._printerData.model === PrinterModel.P2S ||
 			this._printerData.model === PrinterModel.A1 ||
 			this._printerData.model === PrinterModel.A1M
 		) {
@@ -425,6 +426,8 @@ export class BambuClient extends events.EventEmitter<keyof BambuClientEvents> {
 					this._printerData.model = PrinterModel.P1P
 				else if (otaModule.sn.startsWith("01P"))
 					this._printerData.model = PrinterModel.P1S
+				else if (otaModule.sn.startsWith("22E"))
+					this._printerData.model = PrinterModel.P2S
 				else if (otaModule.sn.startsWith("030")) this._printerData.model = PrinterModel.A1
 				else if (otaModule.sn.startsWith("039"))
 					this._printerData.model = PrinterModel.A1M

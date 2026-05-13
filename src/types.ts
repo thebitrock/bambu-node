@@ -32,6 +32,7 @@ export enum PrinterModel {
 	X1E = "X1E",
 	P1P = "P1P",
 	P1S = "P1S",
+	P2S = "P2S",
 	A1 = "A1",
 	A1M = "A1M",
 }
